@@ -45,4 +45,8 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+    public function notes()     { return $this->hasMany(\App\Models\Note::class); }
+public function paiements() { return $this->hasMany(\App\Models\Paiement::class); }
+public function fichiers()  { return $this->hasMany(\App\Models\Fichier::class); }
+
 }
